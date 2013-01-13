@@ -8,6 +8,7 @@ user 对 blog 和 course 都是多对多比较好。
 如有必要未来可以给，特定会员打标签，类似于 `github staff`
 其实我们也可以将用户主页改为 `hpcasts.com/happypeter`, 因为所有的课程都是 `hpcasts.com/1111-course-name` 是可以区分开的，但是为了彰显 __本站的基本元素是课程__ 所以 URL 的顶级只为课程保留。
 
+
 ### blog
 Same as “github blog", that is
 
@@ -18,6 +19,7 @@ hpcasts.com/blog/12-site-news
 ```
 
 ### 课程（course）
+@daqing believe `hpcasts.com/course/0132-course-name` is prettier
 课程是 hpcasts.com 的基本元素，所以 URL 直接部署在顶级，
 
 ```
