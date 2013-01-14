@@ -20,11 +20,13 @@ hpcasts.com/blog/12-site-news
 
 ### 课程（course）
 @daqing believe `hpcasts.com/course/0132-course-name` is prettier
+
 课程是 hpcasts.com 的基本元素，所以 URL 直接部署在顶级，
 
 ```
 hpcasts.com/1453-javascript-basics
 ```
+If I type `hpcasts.com/1453` I will get the course, and I shall be redirected to `hpcasts.com/1453-javascript-basics`
 
 ### 分类
 没门课程只能属于一个分类，分类作为一个 resource, has_many courses. 
