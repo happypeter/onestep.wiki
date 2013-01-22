@@ -16,3 +16,16 @@ a {
 }
 ```
 
+### 中文正文内容样式
+
+```
+@mixin chinese-style {
+  font-family: 'Microsoft YaHei', 微软雅黑, 'SimSun', Arial, Lucida Grande, Tahoma, sans-serif;
+  text-align: left;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 22px;
+  color: rgb(102, 102, 102);
+  letter-spacing: 2px;
+}
+```
