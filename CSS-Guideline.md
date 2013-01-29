@@ -1,6 +1,8 @@
 基本色：绿色
 
- $link-green: #008C7E 
+   $link-green: #008C7E 
+   color: rgba($link-green, .25);
+
 ### 链接
 
 用色参照 http://www.sunshine-library.org/q-a/
