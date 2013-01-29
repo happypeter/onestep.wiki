@@ -1,3 +1,8 @@
+### css coding style
+
+https://github.com/styleguide/css
+
+### color theme
 基本色：绿色
 
     $link-green: #008C7E 
