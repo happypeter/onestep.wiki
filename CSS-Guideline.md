@@ -1,7 +1,7 @@
 基本色：绿色
 
-   $link-green: #008C7E 
-   color: rgba($link-green, .25);
+    $link-green: #008C7E 
+    color: rgba($link-green, .25);
 
 ### 链接
 
