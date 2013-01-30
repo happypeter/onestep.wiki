@@ -45,14 +45,13 @@ github 也不是每个页面都有 `<body class="#{controller}">` 页面多了�
 - 把各个页面都可能用到的元器件（如评论框）放在 `components/` 下
 - 插件相关的(如 `bootstrap.css`)放在 `plugins/` 之下
 - 有些内容如 markdown 的风格，并不以单独的元器件的形式出现，因为它会和别的 style 去共同影响一个元素。
-  同时又明显不是影响全局的东西，所以又不能放在 `globals/` 下，所以我们把它放在 `shared/` 下
+  我们把它放在 `shared/` 下，`shared/common.css` 中放一些全站默认的 style，如 `<body`, `<hr>`...
   
 - 各个局部的（如 layout.css, about.css), 放 `sectioins/` 之下
-  - <body> 这个元素放在 layout.css 中，它只是一个元素，算不上 global 的东西。
-  - 具体的一个页面如 about 页，会应用 `globals/` + `plugins` + `shared` + `layout.css 中 body` 的样式
+  - 具体的一个页面如 about 页，会应用 `globals/` + `plugins` + `shared` 的样式
     但是如果我们像对 about 页面中的 img 做特殊的 styling, 就不能只写成 `img {} ` 或 `thumbnail img` 因为这样
     就会影响全站的风格，是绝不允许的。而要用一个 `<div class="employee-container">` 将 img 包含，然后 about.css
     中写 `.employee-container img{}`。另外要 __严格__ 保证 `employee-container` 这个东西只出现在 about 的相关页面中
     如果不是的话，那 `.employee-container img{ css }` 就应移动到 `shared/`
 
-  - sections/ 下的 css, 除 layout.css 比较特殊外，不能作用于本文件以外的 scope
+  - 总之，sections/ 下的 css 文件, layout.css 也不例外(所以这里面不能出现 body 或 .container 的样式)，不能作用于本文件以外的 scope
