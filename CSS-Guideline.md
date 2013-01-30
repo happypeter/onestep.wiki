@@ -55,3 +55,4 @@ github 也不是每个页面都有 `<body class="#{controller}">` 页面多了�
     如果不是的话，那 `.employee-container img{ css }` 就应移动到 `shared/`
   - 局部 css 中也可已有 variables 和 mixin 的定义和使用。
   - 总之，sections/ 下的 css 文件, layout.css 也不例外(所以这里面不能出现 body 或 .container 的样式)，不能作用于本文件以外的 scope
+- 在 application.css.scss 中使用sprocket 的 require, 这样 `.css.erb` 才能被处理。然后在所有用到 `globals/*` 的文件中做 variables 和 mixin 的 import。require 时，shared/ 和 plugin/ 要先于 components/ 和 sections/
