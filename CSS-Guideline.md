@@ -53,5 +53,5 @@ github 也不是每个页面都有 `<body class="#{controller}">` 页面多了�
     就会影响全站的风格，是绝不允许的。而要用一个 `<div class="employee-container">` 将 img 包含，然后 about.css
     中写 `.employee-container img{}`。另外要 __严格__ 保证 `employee-container` 这个东西只出现在 about 的相关页面中
     如果不是的话，那 `.employee-container img{ css }` 就应移动到 `shared/`
-
+  - 局部 css 中也可已有 variables 和 mixin 的定义和使用。
   - 总之，sections/ 下的 css 文件, layout.css 也不例外(所以这里面不能出现 body 或 .container 的样式)，不能作用于本文件以外的 scope
