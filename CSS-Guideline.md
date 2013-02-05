@@ -2,11 +2,7 @@
 
 https://github.com/styleguide/css
 
-### color theme
-基本色：绿色
-
-    $link-green: #008C7E 
-    color: rgba($link-green, .25);
+关于用色，参照 [[brand style guide]]
 
 ### 链接
 
