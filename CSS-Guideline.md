@@ -52,3 +52,8 @@ github 也不是每个页面都有 `<body class="#{controller}">` 页面多了�
   - 局部 css 中也可已有 variables 和 mixin 的定义和使用。
   - 总之，sections/ 下的 css 文件, layout.css 也不例外(所以这里面不能出现 body 或 .container 的样式)，不能作用于本文件以外的 scope
 - 在 application.css.scss 中使用sprocket 的 require, 这样 `.css.erb` 才能被处理。然后在所有用到 `globals/*` 的文件中做 variables 和 mixin 的 import。
+
+
+### Nice to do
+1. if you define `menu-container` in `shared/menu.css.scss` and use it to control a `ul` in about page
+   Later you want to add some sepcial styling in `about.css.scss`, sure you can use `.about menu-container {}` , but don't do it, you may nastly affect how menu.css.scss works in the future. Try NOT to define the save class style in two different files. Instead you define a new class name, say `menu-about`, define it's style in about.css.scss, in your view file have `<div class="menu-container menu-about">`.
