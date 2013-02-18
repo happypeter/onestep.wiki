@@ -1,4 +1,4 @@
-### user
+### 用户 user
 
 ```
 hpcasts.com/member/happypeter
@@ -9,7 +9,7 @@ user 对 blog 和 course 都是多对多比较好。
 其实我们也可以将用户主页改为 `hpcasts.com/happypeter`, 因为所有的课程都是 `hpcasts.com/1111-course-name` 是可以区分开的，但是为了彰显 __本站的基本元素是课程__ 所以 URL 的顶级只为课程保留。
 
 
-### blog
+### 博客 blog
 Same as “github blog", that is
 
 ```
@@ -28,12 +28,12 @@ hpcasts.com/1453-javascript-basics
 ```
 If I type `hpcasts.com/1453` I will get the course, and I shall be redirected to `hpcasts.com/1453-javascript-basics`
 
-### 分类
-没门课程只能属于一个分类，分类作为一个 resource, has_many courses. 
+### 分类 cat
+每门课程只能属于一个分类，分类作为一个 resource, has_many courses. 
 `hpcasts.com/cat/1-web-dev` 列出具体一个分类的所有课程
 `hpcasts.com/cat` 查看所有分类
 
-### 标签
+### 标签 tag
 标签用 taggings, 实现多对多。
 一门课程可以打多个标签，这个暂时不用实现。`hpcast.com/tag/01-git`
 这个肯定是很有用的，但是必要的吗？ Do Less！
