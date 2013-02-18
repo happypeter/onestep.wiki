@@ -25,7 +25,7 @@ hpcasts.com/blog/12-site-news
 ```
 hpcasts.com/1453-javascript-basics
 ```
-If I type `hpcasts.com/1453` I will get the course, and I shall be redirected to `hpcasts.com/1453-javascript-basics`
+If I type `hpcasts.com/1453` I will get the course, and be redirected to `hpcasts.com/1453-javascript-basics`
 
 ### 分类 cat
 每门课程只能属于一个分类，分类作为一个 resource, has_many courses. 
@@ -39,3 +39,7 @@ If I type `hpcasts.com/1453` I will get the course, and I shall be redirected to
 
 ### 初级/中级/高级
 这个在每一门课的 record 的里，加个字段就好了，"Beginner“ "intermediate" ”advanced", 然后在 i18n 文件中给出中文翻译就行。
+
+### 讨论一下
+
+https://github.com/happypeter/onestep/issues/12
