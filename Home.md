@@ -1,1 +1,1 @@
-Welcome to the onestep wiki!
+[[coding style]]
