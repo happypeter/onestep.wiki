@@ -19,7 +19,6 @@ hpcasts.com/blog/12-site-news
 ```
 
 ### 课程（course）
-@daqing believe `hpcasts.com/course/0132-course-name` is prettier
 
 课程是 hpcasts.com 的基本元素，所以 URL 直接部署在顶级，
 
