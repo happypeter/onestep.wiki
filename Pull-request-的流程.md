@@ -4,7 +4,7 @@
 
 
 ## 一次 PR 被 merge 之后的工作流
-分支名应该是跟 patch 对应的，比如上次修改了用户如果登陆就隐藏登陆框的问题，那分支名就可以叫 `hide_from` 或者叫 `hide` 都行，叫 `asmcos_work` 是没有意义的。
+分支名应该是跟 patch 对应的，比如上次修改了用户如果登陆就隐藏登陆框的问题，那分支名就可以叫 `hide_form` 或者叫 `hide` 都行，叫 `asmcos_work` 是没有意义的。
 
 上次 asmcos_work 分支被 merge 之后，后续的操作应该是这样的：
 
