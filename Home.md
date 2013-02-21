@@ -1,3 +1,14 @@
-[[coding style]]
+wiki 我觉得大概可以分两类：
 
-[[Pull Request 的流程]]
+### 一种是硬性纲领性的
+
+   - [[coding style]]
+   - [[Brand style guide]]
+   - [[CSS Guideline]]
+   - [[URL Structure]]
+
+### 另一种是技巧总结性
+
+   - [[video_player]]
+   - [[视频课程制作须知]]
+   - [[Pull Request 的流程]]
