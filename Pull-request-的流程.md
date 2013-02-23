@@ -31,7 +31,7 @@
 
 
 
-### 一次 Pull Request 的内容越少越好
+## 一次 Pull Request 的内容越少越好
 实例：https://github.com/happypeter/onestep/pull/86
 
 内容多， maintainer 在 review 代码的时候就会很吃力。不过大家也注意到其实我的这一个 PR 是分多个 commit 的，每个 commit 都有单独的说明，所以这一点是好的。
