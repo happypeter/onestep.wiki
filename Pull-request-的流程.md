@@ -28,16 +28,3 @@
         git push origin member
    
 1. 这样回到 github.com 对比你自己 fork 上的这个 member 分支和 upstream 的 master 分支，发出新的 Pull Request
-
-
-
-## 一次 Pull Request 的内容越少越好
-实例：https://github.com/happypeter/onestep/pull/86
-
-内容多， maintainer 在 review 代码的时候就会很吃力。不过大家也注意到其实我的这一个 PR 是分多个 commit 的，每个 commit 都有单独的说明，所以这一点是好的。
-
-一次 PR 会被在任意时刻 merge 到 upstream/master 之中，我们的原则是任何一个 PR 都不能把网站搞垮。也就是
-
-    upstream/master will always be deployable
-
-以我的这个 PR 为例，如果我单独拿出前一个或者两个 commit 做 PR，那这个 PR merge 到 master 之上，我们的很多页面就是一团遭，所以是不能允许的。
