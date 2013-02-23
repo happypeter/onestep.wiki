@@ -38,6 +38,6 @@
 
 一次 PR 会被在任意时刻 merge 到 upstream/master 之中，我们的原则是任何一个 PR 都不能把网站搞垮。也就是
 
-upstream/master will always be production ready
+    upstream/master will always be deployable
 
 以我的这个 PR 为例，如果我单独拿出前一个或者两个 commit 做 PR，那这个 PR merge 到 master 之上，我们的很多页面就是一团遭，所以是不能允许的。
