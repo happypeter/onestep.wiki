@@ -16,7 +16,7 @@
 
         git push origin :asmcos_work
 
-1. 前两部其实都是 optional 的，但是要注意的是，在写作下一个 patch 的时候要另起一个新分支
+1. 前面两步其实都是 optional 的，但是要注意的是，在写作下一个 patch 的时候要另起一个新分支
 
 1. 首先回到自己的 master
      
