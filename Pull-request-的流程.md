@@ -2,6 +2,8 @@
 
 - [github fork](http://happycasts.net/episodes/37)
 
+## Right before you send your Pull Request
+do a `git rebase upstream/master` plz. The reason: https://github.com/happypeter/onestep/pull/96
 
 ## 一次 PR 被 merge 之后的工作流
 分支名应该是跟 patch 对应的，比如上次修改了用户如果登陆就隐藏登陆框的问题，那分支名就可以叫 `hide_from` 或者叫 `hide` 都行，叫 `asmcos_work` 是没有意义的。
