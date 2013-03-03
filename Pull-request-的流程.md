@@ -5,6 +5,10 @@
 ## Right before you send your Pull Request
 do a `git rebase upstream/master` plz. The reason: https://github.com/happypeter/onestep/pull/96
 
+
+## 讨论审核一个 PR
+
+如果你看到别人提到的问题，觉得有必要修改一下你的 PR，这时当然可以关闭这个 PR 回到本地重发一个 PR。但是也可以直接在原有的 branch 上继续做新的 commits 然后 push 上来，这样这个 PR 会自动更新，你最新的这个 commit 也将成为本 PR 的一部分。[参考](http://www.youtube.com/watch?list=UUd-EhXGbXSozuzsAAdPIn3A&feature=player_detailpage&v=61WbzS9XMwk#t=262s)
 ## 一次 PR 被 merge 之后的工作流
 分支名应该是跟 patch 对应的，比如上次修改了用户如果登陆就隐藏登陆框的问题，那分支名就可以叫 `hide_from` 或者叫 `hide` 都行，叫 `asmcos_work` 是没有意义的。
 
