@@ -14,3 +14,4 @@ wiki 我觉得大概可以分两类：
    - [[视频课程制作须知]]
    - [[Pull Request 的流程]]
    - [[deploy]]
+   - [[upyun]]
