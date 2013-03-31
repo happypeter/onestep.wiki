@@ -34,6 +34,10 @@ https://speakerdeck.com/c/design
 ### 初级/中级/高级
 这个在每一门课的 record 的里，加个字段就好了，"Beginner“ "intermediate" ”advanced", 然后在 i18n 文件中给出中文翻译就行。
 
-### 讨论一下
+
+### 基本业务逻辑
+一个 member 可以建一或多门 course，一个 course 中可以有一或多个 video。That's it! 暂时不要一些中间概念如“一节课”。
+
+### 讨论
 
 https://github.com/happypeter/onestep/issues/130
