@@ -4,3 +4,7 @@ I am talking about http://videojs.com/ here now.
 1. You can not set `video#videojs` size in a .css file, you have to set `width&height` inline with the html, otherwise the videojs js file will set it for you, and put the value inline, thus whatever you do in .css will not work.
 
 2. And do remember to load the js file for videojs, I just put `<script vjs...>` in the video player partial. and it works for me.
+
+
+### Fits all ratio
+https://vimeo.com has videos of different ratio shown even on the same page, looks nice, just keep width the same, never mind the height, I will write JS or what ever to give people the freedom to choose their own ratio.
