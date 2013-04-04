@@ -1,10 +1,37 @@
-### css coding style
+## css coding style
 
 https://github.com/styleguide/css
 
-关于用色，参照 [[brand style guide]]
+## 颜色
+参照 [[brand style guide]]
 
-### 链接
+## 变量(variables)
+
+全局的变量定义在这里：[onestep/app/assets/stylesheets/globals/variables.css.scss](https://github.com/happypeter/onestep/blob/master/app/assets/stylesheets/globals/variables.css.scss)
+```
+// Global variables that you can use anywhere.
+
+//describable variables
+$light-gray: #ececec;
+$dark-gray: #666; //rgb(102, 102, 102);
+$light-blue: #7ac9de;
+$custom-green: #008C7E; /* http://www.sunshine-library.org/q-a/ */
+$custom-green-a: #529f86;
+
+//functional variables
+$font-gray: $dark-gray;
+$link-green: $custom-green;
+$background-green: $custom-green-a;
+```
+
+
+#### 如何使用
+在css文件的开头导入： @import "globals/variables"; 参照[这里](https://github.com/happypeter/onestep/blob/master/app/assets/stylesheets/sections/course.css.scss#L1)。
+
+#### 如何更好的定义变量
+变量的定义分为两种： **描述** 性的和 **功能** 性的，两者配合使用。
+
+## 链接
 
 用色参照 http://www.sunshine-library.org/q-a/
 样式参照 github
@@ -19,7 +46,7 @@ a {
 }
 ```
 
-### 中文正文内容样式
+## 中文正文内容样式
 
 ```
 @mixin chinese-style {
@@ -33,7 +60,7 @@ a {
 }
 ```
 
-### [Namespace 及组织结构](#namespace)
+## [Namespace 及组织结构](#namespace)
 github 也不是每个页面都有 `<body class="#{controller}">` 页面多了这个也不太好使。
 所以我们这样，遵照：https://github.com/styleguide/css
 
@@ -54,6 +81,6 @@ github 也不是每个页面都有 `<body class="#{controller}">` 页面多了�
 - 在 application.css.scss 中使用sprocket 的 require, 这样 `.css.erb` 才能被处理。然后在所有用到 `globals/*` 的文件中做 variables 和 mixin 的 import。
 
 
-### Nice to do
+## Nice to do
 1. if you define `menu-container` in `shared/menu.css.scss` and use it to control a `ul` in about page
    Later you want to add some sepcial styling in `about.css.scss`, sure you can use `.about menu-container {}` , but don't do it, you may nastly affect how menu.css.scss works in the future. Try NOT to define the same class style in two different files. Instead you define a new class name, say `menu-about`, define its style in about.css.scss, in your view file have `<div class="menu-container menu-about">`.
