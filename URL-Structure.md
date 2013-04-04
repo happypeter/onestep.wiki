@@ -43,3 +43,4 @@ __Edit:__ 由于现在的课程上传已经公开，所以像这种相对概念�
 ### 讨论
 
 https://github.com/happypeter/onestep/issues/130
+https://github.com/happypeter/onestep/issues/173#issuecomment-15880707
