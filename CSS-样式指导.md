@@ -6,6 +6,7 @@
 ## 变量(variables)
 
 全局的变量定义在这里：[onestep/app/assets/stylesheets/globals/variables.css.scss](https://github.com/happypeter/onestep/blob/master/app/assets/stylesheets/globals/variables.css.scss)
+
 ```
 // Global variables that you can use anywhere.
 
@@ -22,6 +23,7 @@ $link-green: $custom-green;
 $background-green: $custom-green-a;
 ```
 
+html tag 命名可参看 http://schema.org/
 #### 如何使用
 在css文件的开头导入： @import "globals/variables"; 参照[这里](https://github.com/happypeter/onestep/blob/master/app/assets/stylesheets/sections/course.css.scss#L1)。
 
