@@ -7,6 +7,7 @@ wiki 我觉得大概可以分两类：
    - [[CSS 样式指导]]
    - [[URL Structure]]
    - [[公司愿景]]
+   - [[Service Terms]]
 
 ### 另一种是技巧总结性
 
