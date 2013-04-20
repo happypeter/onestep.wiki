@@ -8,3 +8,8 @@ I am talking about http://videojs.com/ here now.
 
 ### Fits all ratio
 https://vimeo.com has videos of different ratio shown even on the same page, looks nice, just keep width the same, never mind the height, I will write JS or what ever to give people the freedom to choose their own ratio.
+
+
+### video bumpers, sth fancy
+
+http://www.lynda.com/CSS-tutorials/HTML5-Projects-Video-Bumpers/122425-2.html
