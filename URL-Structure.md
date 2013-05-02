@@ -40,6 +40,9 @@ __Edit:__ 由于现在的课程上传已经公开，所以像这种相对概念�
 ### 基本业务逻辑
 一个 member 可以建一或多门 course，一个 course 中可以有一或多个 video。That's it! 暂时不要一些中间概念如“一节课”。
 
+### URL simliar sites
+- <http://instagram.com/holman/>
+- <https://speakerdeck.com/happypeter>
 ### 讨论
 
 - https://github.com/happypeter/onestep/issues/130
