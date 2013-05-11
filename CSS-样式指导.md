@@ -1,5 +1,7 @@
 我们的CSS主要参考[github的CSS样式指导](https://github.com/styleguide/css)。
 
+Programming is the process to design your own DSL. --Dave Tomas
+
 ## 颜色
 参照 [[brand style guide]]
 
