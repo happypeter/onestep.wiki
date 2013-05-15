@@ -1,0 +1,1 @@
+the ffmpeg in ubuntu repo does not really transcode the MS formats to real MP4, so I need to compile myself.
