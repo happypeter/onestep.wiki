@@ -3,8 +3,8 @@
 ```
 hpcasts.com/happypeter
 ```
-而且 老师和学员 都是member，体现大家共同建设本站的，各自平等。
-如有必要未来可以给，特定会员打标签，类似于 `github staff`
+老师和学员都是网站的成员（member），体现出大家是共同建设本站的，各自平等。
+如有必要未来可以给特定成员加标签，类似于 `github staff`
 
 ### 博客 blog
 Same as “github blog", that is
