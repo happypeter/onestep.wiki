@@ -1,6 +1,6 @@
-我们的CSS主要参考[github的CSS样式指导](https://github.com/styleguide/css)。
+我们的CSS主要参考 [github 的CSS样式指导](https://github.com/styleguide/css)
 
-Programming is the process to design your own DSL. --Dave Tomas
+>Programming is the process to design your own DSL. --Dave Tomas
 
 ## 颜色
 参照 [[brand style guide]]
@@ -41,7 +41,8 @@ html tag 命名可参看 http://schema.org/
 链接的颜色定义为[$link-green](https://github.com/happypeter/onestep/blob/master/app/assets/stylesheets/globals/variables.css.scss#L12)
 
 #### 例子：
-```
+
+```sass
 a {
   color: $link-green;
   &:hover {
