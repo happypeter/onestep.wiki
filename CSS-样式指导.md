@@ -1,41 +1,7 @@
 我们的CSS主要参考 [github 的CSS样式指导](https://github.com/styleguide/css)
 
->Programming is the process to design your own DSL. --Dave Tomas
-
-## 颜色
+### theme 颜色
 参照 [[brand style guide]]
-
-## 变量(variables)
-
-全局的变量定义在这里：[onestep/app/assets/stylesheets/globals/variables.css.scss](https://github.com/happypeter/onestep/blob/master/app/assets/stylesheets/globals/variables.css.scss)
-
-```
-// Global variables that you can use anywhere.
-
-//describable variables
-$light-gray: #ececec;
-$dark-gray: #666; //rgb(102, 102, 102);
-$light-blue: #7ac9de;
-$custom-green: #008C7E; /* http://www.sunshine-library.org/q-a/ */
-$custom-green-a: #529f86;
-
-//functional variables
-$font-gray: $dark-gray;
-$link-green: $custom-green;
-$background-green: $custom-green-a;
-```
-
-html tag 命名可参看 http://schema.org/
-#### 如何使用
-在css文件的开头导入： @import "globals/variables"; 参照[这里](https://github.com/happypeter/onestep/blob/master/app/assets/stylesheets/sections/course.css.scss#L1)。
-
-#### 如何更好的定义变量
-变量的定义分为两种： **描述** 性的和 **功能** 性的，一般两者配合使用。
-
-- 描述性的变量在定义时，要清楚而具体地说明变量的值的特点，如代码中的`$light-gray: #ececec;`和`$dark-gray: #666;`就是对颜色的值很清楚而具体的描述。但有时候描述可能很困难，比如我们自己定义的绿色`#008C7E`，就很难说明它是哪种的绿，所以我们就叫它自定义的绿：`$custom-green: #008C7E;`。而如果还有另外的自定义的绿的话，可以用字母做后缀的形式，即代码中的`$custom-green-a: #529f86;`，可以依次-b，-c。。。。。。
-- 功能性的变量在定义时，要说明变量具体是用在什么地方，比如，如果用于字体的颜色，可以定义成font-color（两个单词中间用中横线`-`连接），然后配合描述性的变量来使用，如`$font-color: $dark-gray;`。如果还需要再定义的字体的颜色的话，参照上面描述性的变量的命名方法，也可以定义成`$font-color-a: $dark-gray;`，依次-b，-c。。。。。。
-
-一般包含有具体的值的变量，都定义在描述性的变量中，而在功能性的变量中去引用。目的是更加易读，可维护性也更高。
 
 ## 链接
 链接的颜色定义为[$link-green](https://github.com/happypeter/onestep/blob/master/app/assets/stylesheets/globals/variables.css.scss#L12)
@@ -52,7 +18,7 @@ a {
 }
 ```
 
-## 中文正文内容样式
+### 中文正文内容样式
 
 ```
 @mixin chinese-style {
