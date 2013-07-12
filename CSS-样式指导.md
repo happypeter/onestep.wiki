@@ -3,36 +3,7 @@
 ### theme 颜色
 参照 [[brand style guide]]
 
-## 链接
-链接的颜色定义为[$link-green](https://github.com/happypeter/onestep/blob/master/app/assets/stylesheets/globals/variables.css.scss#L12)
-
-#### 例子：
-
-```sass
-a {
-  color: $link-green;
-  &:hover {
-    color: $link-green;
-    text-decoration: underline;
-  }
-}
-```
-
-### 中文正文内容样式
-
-```
-@mixin chinese-style {
-  font-family: 'Microsoft YaHei', 微软雅黑, 'SimSun', Arial, Lucida Grande, Tahoma, sans-serif;
-  text-align: left;
-  font-size: 14px;
-  font-weight: normal;
-  line-height: 22px;
-  color: rgb(102, 102, 102);
-  letter-spacing: 2px;
-}
-```
-
-## [Namespace 及组织结构](#namespace)
+### [Namespace 及组织结构](#namespace)
 github 也不是每个页面都有 `<body class="#{controller}">` 页面多了这个也不太好使。
 所以我们这样，遵照：https://github.com/styleguide/css
 
@@ -53,6 +24,6 @@ github 也不是每个页面都有 `<body class="#{controller}">` 页面多了�
 - 在 application.css.scss 中使用sprocket 的 require, 这样 `.css.erb` 才能被处理。然后在所有用到 `globals/*` 的文件中做 variables 和 mixin 的 import。
 
 
-## Nice to do
+### Nice to do
 1. if you define `menu-container` in `shared/menu.css.scss` and use it to control a `ul` in about page
    Later you want to add some sepcial styling in `about.css.scss`, sure you can use `.about menu-container {}` , but don't do it, you may nastly affect how menu.css.scss works in the future. Try NOT to define the same class style in two different files. Instead you define a new class name, say `menu-about`, define its style in about.css.scss, in your view file have `<div class="menu-container menu-about">`.
