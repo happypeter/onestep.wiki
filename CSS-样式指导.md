@@ -3,6 +3,10 @@
 ### theme 颜色
 参照 [[brand style guide]]
 
+### flatui
+
+不用 flatui: https://github.com/happypeter/onestep/issues/399
+
 ### [Namespace 及组织结构](#namespace)
 github 也不是每个页面都有 `<body class="#{controller}">` 页面多了这个也不太好使。
 所以我们这样，遵照：https://github.com/styleguide/css
