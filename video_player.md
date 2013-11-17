@@ -22,3 +22,7 @@ https://vimeo.com has videos of different ratio shown even on the same page, loo
 ### video bumpers, sth fancy
 
 http://www.lynda.com/CSS-tutorials/HTML5-Projects-Video-Bumpers/122425-2.html
+
+### 跨平台，地区，浏览器，兼容性测试
+
+https://github.com/happypeter/onestep/issues/209
