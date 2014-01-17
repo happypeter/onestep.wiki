@@ -29,3 +29,6 @@ edit `database.yml` to set the mysql password there
 rake db:create RAILS_ENV=production
 mysql -uroot -pMYPASSWORD onestep_production<onestep_production.sql
 ```
+
+### uploads
+need to cp public/uploads
