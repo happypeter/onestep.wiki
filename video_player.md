@@ -28,3 +28,7 @@ http://www.lynda.com/CSS-tutorials/HTML5-Projects-Video-Bumpers/122425-2.html
 ### 跨平台，地区，浏览器，兼容性测试
 
 https://github.com/happypeter/onestep/issues/209
+
+### mov 不行，mp4 行，弱智的 ie 问题
+
+https://github.com/happypeter/onestep/issues/514
