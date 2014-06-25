@@ -6,6 +6,7 @@ NOTE: ubuntu1204 in use here
 
 ### the rmagick stuff, upyun
 
+- sudo apt-get install mediainfo
 - [issue 41](https://github.com/happypeter/onestep/issues/41)
 - make sure `config/settings.yml` is copied to the new codebase
 
