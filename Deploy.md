@@ -1,4 +1,4 @@
-NOTE: ubuntu1204 in use here
+NOTE: 下面的内容基本上是在 ubuntu1204 下的操作，部分内容针对 ubuntu1404 做了更新，后续开发咱们都用1404了
 
 ### install ruby with rbenv
 
