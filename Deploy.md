@@ -18,6 +18,7 @@ NOTE: ubuntu1204 in use here
 
 ```
 sudo apt-get install graphicsmagick-libmagick-dev-compat
+sudo apt-get install libmagickcore-dev
 sudo apt-get install  libmagickwand-dev
 ```
 
