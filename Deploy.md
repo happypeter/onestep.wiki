@@ -4,13 +4,12 @@ NOTE: ubuntu1204 in use here
 
 - <http://happycasts.net/episodes/38>
 
-### the rmagick stuff, upyun
+### mediainfo 是用来得到视频时长，长宽比等数据的
 
-- sudo apt-get install mediainfo
-- [issue 41](https://github.com/happypeter/onestep/issues/41)
-
+```
+sudo apt-get install mediainfo
+```
   
-- make sure `config/settings.yml` is copied to the new codebase
 
 ### rmagick
 
@@ -24,12 +23,15 @@ sudo apt-get install  libmagickwand-dev
 
 ### passenger
 
+下面内容需要1G以上的内存，可以考虑使用 [nginx&passenger 的方式](https://github.com/peatio/peatio/blob/master/doc/deploy-ubuntu.md)
 ```
 gem install passenger
 ### things needed for passenger
 sudo  apt-get install libcurl4-openssl-dev  apache2-prefork-dev  libapr1-dev  libaprutil1-dev
 passenger-install-apache2-module
 ```
+
+
 
 ### mysql
 
