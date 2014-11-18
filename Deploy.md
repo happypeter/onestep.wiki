@@ -8,7 +8,18 @@ NOTE: ubuntu1204 in use here
 
 - sudo apt-get install mediainfo
 - [issue 41](https://github.com/happypeter/onestep/issues/41)
+
+  
 - make sure `config/settings.yml` is copied to the new codebase
+
+### rmagick
+
+直接 bundle 的时候 rmagick 这个 gem 装不上，在 ubuntu14.04/12.04 系统上，执行
+
+```
+sudo apt-get install graphicsmagick-libmagick-dev-compat
+sudo apt-get install  libmagickwand-dev
+```
 
 ### passenger
 
