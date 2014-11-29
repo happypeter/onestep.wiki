@@ -1,5 +1,11 @@
 NOTE: 下面的内容基本上是在 ubuntu1204 下的操作，部分内容针对 ubuntu1404 做了更新，后续开发咱们都用1404了
 
+创建新用户
+
+```
+adduser peter --ingroup sudo
+```
+
 ### install ruby with rbenv
 
 - <http://happycasts.net/episodes/38>
