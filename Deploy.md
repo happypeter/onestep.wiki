@@ -53,9 +53,18 @@ find the following lines, and uncomment them:
 
     passenger_root /usr/lib/ruby/vendor_ruby/phusion_passenger/locations.ini;
     passenger_ruby /usr/bin/ruby;
+
 update the second line to read:
 
     passenger_ruby /home/deploy/.rbenv/shims/ruby;
+
+create symlink for conf
+
+
+    sudo ln -s /home/peter/onestep/config/nginx.conf /etc/nginx/sites-available/onestep.conf
+    sudo rm /etc/nginx/sites-available/default
+    sudo service nginx reload
+
 ### mysql
 
 ```
