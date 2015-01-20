@@ -27,16 +27,24 @@ sudo apt-get install libmagickcore-dev
 sudo apt-get install  libmagickwand-dev
 ```
 
-### passenger
+### 安装 nginx
 
-下面内容需要1G以上的内存，可以考虑使用 [nginx&passenger 的方式](https://github.com/peatio/peatio/blob/master/doc/deploy-ubuntu.md)
-```
-gem install passenger
-### things needed for passenger
-sudo  apt-get install libcurl4-openssl-dev  apache2-prefork-dev  libapr1-dev  libaprutil1-dev
-passenger-install-apache2-module
-```
+安装需要的密钥：
 
+<!-- Phusion's PGP key to verify packages -->
+
+    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7
+
+
+让 apt-get 支持 https
+
+    sudo apt-get install apt-transport-https ca-certificates
+    sudo add-apt-repository 'deb https://oss-binaries.phusionpassenger.com/apt/passenger trusty main'
+    sudo apt-get update
+
+安装 nginx 和 passenger，注意这样安装，就不用执行 `passenger-install-nginx-module` 了
+
+    sudo apt-get install nginx-extras passenger
 
 
 ### mysql
