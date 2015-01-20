@@ -47,6 +47,15 @@ sudo apt-get install  libmagickwand-dev
     sudo apt-get install nginx-extras passenger
 
 
+配置 nginx 和 passenger
+
+find the following lines, and uncomment them:
+
+    passenger_root /usr/lib/ruby/vendor_ruby/phusion_passenger/locations.ini;
+    passenger_ruby /usr/bin/ruby;
+update the second line to read:
+
+    passenger_ruby /home/deploy/.rbenv/shims/ruby;
 ### mysql
 
 ```
