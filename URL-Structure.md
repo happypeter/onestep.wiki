@@ -19,7 +19,7 @@ hpcasts.com/blog/12-site-news
 
 follow github and speakerdeck.com
 ```
-hpcasts.com/happypeter/html-basics
+/happypeter/html-basics
 ```
 
 ### 分类 cat
