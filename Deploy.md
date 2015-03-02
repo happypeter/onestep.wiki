@@ -27,6 +27,14 @@ sudo apt-get install libmagickcore-dev
 sudo apt-get install  libmagickwand-dev
 ```
 
+或者试试这个
+
+```
+sudo apt-get install imagemagick
+```
+
+不管怎么装，保证 rmagick 能装上就行了
+
 ### 安装 nginx
 
 安装需要的密钥：
