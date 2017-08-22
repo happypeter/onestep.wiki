@@ -1,7 +1,3 @@
-NOTE: http://mediaelementjs.com/ is now used for haoqicat
-
-
-
 ### Discussion
 
 <https://github.com/happypeter/onestep/issues/208>
