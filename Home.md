@@ -4,20 +4,14 @@ wiki 我觉得大概可以分两类：
 
    - [[Brand style guide]]
    - [[CSS 样式指导]]
-   - [[JS Guideline]]
    - [[URL Structure]]
    - [[公司愿景]]
    - [[Service Terms]]
-   - [[附件存放]]
-   - [[backup]]
 
 ### 另一种是技巧总结性
 
-   - [[video_player]]
    - [[视频课程制作须知]]
-   - [[Pull Request 的流程]]
    - [[deploy]]
-   - [[upyun]]
    - [[竞争对手]]
    - [[ffmpeg]]
    - [[misc]]
