@@ -13,3 +13,4 @@ MyComponent.js my-component.css
 - 每个 css 文件都是针对一个组件的。
 - 全项目的 className 绝对不重复
 - 允许使用 [styled-components](https://www.styled-components.com/)
+- 总之，干掉“层叠样式表”中的“层叠”二字
