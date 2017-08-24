@@ -3,7 +3,6 @@ wiki 我觉得大概可以分两类：
 ### 一种是硬性纲领性的
 
    - [[Brand style guide]]
-   - [[CSS 样式指导]]
    - [[URL Structure]]
    - [[公司愿景]]
    - [[Service Terms]]
