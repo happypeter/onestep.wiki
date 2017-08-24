@@ -1,0 +1,5 @@
+
+- 整个项目不要任何的全局 css ！
+- 每个 css 文件都是针对一个组件的。
+- 每个组件中的 className 都不允许跟其他任何组件内的 className 重复。
+- 允许使用 [styled-components](https://www.styled-components.com/)
