@@ -36,7 +36,7 @@
   }
 ```
 
-这样的语句，都写到各自需要的组件中，重复几次，没啥大不了。(styled-components 官方有 injectglobal](https://www.styled-components.com/docs/api#injectglobal) 方法，但是也是不推荐过度使用。
+这样的语句，都写到各自需要的组件中，重复几次，没啥大不了。[styled-components 官方有 injectglobal](https://www.styled-components.com/docs/api#injectglobal) 方法，但是也是不推荐过度使用。
 
 ### 具体做法
 
