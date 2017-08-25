@@ -6,6 +6,38 @@
 
 所有我们的目标是：干掉“层叠”二字。
 
+另，每一行 css 都要跟它所服务的 html 紧贴。
+
+
+### 对 body 的重置
+
+直接写到 index.html 中的 style 标签内。
+
+### 对 styled-components 的使用
+
+目前不强求，以后应该会越用越多，styled-components 自身也还有很多东西要调整
+
+
+### 全局样式
+
+尽量不要写全局样式，像
+
+```
+  a {
+    text-decoration: none;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  p {
+    margin: 0;
+  }
+```
+
+这样的语句，都写到各自需要的组件中，重复几次，没啥大不了。(styled-components 官方有 injectglobal](https://www.styled-components.com/docs/api#injectglobal) 方法，但是也是不推荐过度使用。
+
 ### 具体做法
 
 不要把所有的 css 都放到一个 style 文件夹中，而要
