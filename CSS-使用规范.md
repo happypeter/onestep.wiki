@@ -53,4 +53,4 @@ MyComponent.js my-component.css
 - 整个项目不要任何的全局 css 文件，每个 css 文件都是服务且只服务一个组件的
 - 全项目的 className 绝对不重复
 - 允许使用 [styled-components](https://www.styled-components.com/)
-- 设置全局常量文件 src/constants/GlobalStyle.js 文件，存放色盘和字体等需要全局使用的信息。用 react inline style 或者 styled-components 方式使用这些常量。
+- 设置全局常量文件 src/constants/GlobalStyle.js 文件，存放色盘和字体等需要全局使用的信息。用 react inline style 或者 styled-components 方式使用这些常量（我们的项目不需要“可更改主题色“，同时有高保真的 sketch 图，所以重复就重复吧，尽量不必抽出成全局的变量）。
