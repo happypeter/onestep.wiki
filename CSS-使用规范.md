@@ -15,7 +15,7 @@
 
 ### 对 styled-components 的使用
 
-目前不强求，以后应该会越用越多，styled-components 自身也还有很多东西要调整
+目前不强求，以后应该会越用越多，styled-components 自身也还有很多东西要调整：[[styled-components 技巧总结]]
 
 
 ### 全局样式
