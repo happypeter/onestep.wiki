@@ -1,6 +1,6 @@
 ### 纲领性
 
-   - [[公司愿景]]
+   - [公司愿景](vision)
    - [课程文字稿书写规范](shownotes-howto)
    - [功能点](feathers)
 
