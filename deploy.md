@@ -1,13 +1,7 @@
 购买阿里云 ECS 服务器，上面安装 ubuntu 14.04（16.04 操作也基本一样）。
 
-- #################################
-#
-#  本清单基于 ubuntu 14.04，
-#
-#  只是一个清单，不是一个可以安全执行的脚本
-#
-#################################
 
+```sh
 # login as root, and create a new user for all the tasks
 ssh root@the_ip_of_this_server
 adduser peter --ingroup sudo
@@ -59,5 +53,4 @@ echo "export NODE_ENV=production 这样 npm 装包会忽略 devDependency"
 export NODE_ENV=production
 npm i
 
-
-
+```
