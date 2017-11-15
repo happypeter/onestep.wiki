@@ -1,6 +1,6 @@
 ### 使用 styled-components
 
-使用 styled-components 来做样式。 [[styled-components 技巧总结]]
+使用 styled-components 来做样式。
 
 ### 全局样式
 
