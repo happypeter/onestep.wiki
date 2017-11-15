@@ -44,8 +44,13 @@ sudo apt-get install -y mongodb
 #
 #################################
 
-echo "下载源码到服务器"
-git clone git@github.com:happypeter/onestep.git
+本地进入项目 
+
+```
+npm run build
+```
+
+这样项目根目录下的 build/ 文件夹中就是编译输出，配置文件也就会被编译到里面了。
 
 echo "安装 npm 包依赖”
 cd onestep
