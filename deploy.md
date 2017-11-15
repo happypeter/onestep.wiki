@@ -54,3 +54,21 @@ export NODE_ENV=production
 npm i
 
 ```
+
+
+nginx 配置
+
+/etc/nginx/site-enabled/haoqicat.conf
+
+```
+server {
+  listen 80;
+  server_name haoqicat.com;
+  gzip on;
+
+  root /home/peter/sites/haoqicat/;
+  location / {
+    try_files $uri /index.html;
+  }
+}
+```
