@@ -8,7 +8,8 @@
 
 ### Change Log
 
-
+- v3: 2017.11.20
+  - 好奇猫工作室页面，添加了《我们的作品》这一部分
 - v2: 2017.11.08
   - 备注部分，移动到了 https://github.com/happypeter/onestep/wiki/design
   - 个人中心 -> 会员 ，调整为订阅模式
