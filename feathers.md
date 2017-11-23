@@ -31,7 +31,13 @@ github 的做法: http://primercss.io/
 - 视频课程，每一个关注一个主题，所以，未来可以多弄一些学习路线图式的页面，或者直接录一些学习路线图式的大课程。
 
 
+### 代码托管
 
+目前所有代码都是免费获取的，存放到 github/happypeter/demo-haoqi 中
+
+如果要封闭： https://developer.github.com/v3/repos/collaborators/#add-user-as-a-collaborator
+
+所有代码托管到 github 仓库还是最棒的。
 
 ### 老用户登录
 
@@ -52,7 +58,7 @@ github 的做法: http://primercss.io/
 
 ### 课程改版
 
-- 课程应该可以提交新版，叫做 v2 ，v3 
+- 课程应该可以提交新版，叫做 v2 ，v3
 - 所有版本都应该可以在课程链接（ e.g haoqicat.com/antd ）上直接看到
 - 最新版是直接展示的，老版本可以在页面上找到链接，例如 v1
 - 用户一旦付费购买了老版本，新版本也自动免费获取的
