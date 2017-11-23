@@ -1,5 +1,8 @@
 ### ChangeLog
 
+- v4: 2017.11.23
+  - 把 MVP 版的页面要素都添加进来了
+  - 坚持使用 material design 
 - v3: 2017.11.20
   - 好奇猫工作室页面，添加了《我们的作品》这一部分
 - v2: 2017.11.08
@@ -18,6 +21,11 @@
 
 - 完全遵照 https://material.io/
 - 如果可能，照搬：http://www.material-ui.com/#/
+
+### 警告或者提示信息
+
+- 暂时就用 http://www.material-ui.com/#/components/dialog
+- 如果必要，可以仿造一下 https://design.alipay.com/develop/web/components/message/
 
 ### 参考
 
