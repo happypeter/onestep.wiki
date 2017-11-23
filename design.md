@@ -3,7 +3,10 @@
 桌面版按照 container 内容区  1024px 宽度设计，
 代码开发的时候：min-width: 1024px
 
- 我们的品牌色，配活泼色图标，不要颜色太深的图标。比较清爽。
+我们的品牌色，配活泼色图标，不要颜色太深的图标。比较清爽。
+
+- 完全遵照 https://material.io/
+- 如果可能，照搬：http://www.material-ui.com/#/
 
 
 ### Change Log
