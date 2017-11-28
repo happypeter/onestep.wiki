@@ -16,6 +16,11 @@ tagline: 好奇猫的每个课程都是《做一个东西的一二三四步》�
 
 配合订阅基本收费模式。服务模式也要做到简单可期待。以后确定每周五为上新日，发布一门课程。
 
+
+### Search
+
+开发者用到的技巧是海量的。所以 Search 太重要了。例如，我今天突然想学《如何在 vscode 中添加 snippet》于是 google 了一下，马上出来了。haoqicat.com 上也要有强大的搜索。
+
 ### 讨论
 
 - <https://github.com/happypeter/onestep/issues/191>
