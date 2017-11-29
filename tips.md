@@ -46,6 +46,9 @@ UPDATE: 看了 sound-redux 的源码，是在 componentWillMount 中请求的。
 
 用户的登录态完全由 store 中的 isAuthenticated 去控制。
 
+
+### isAuthenticated 初始值问题
+
 isAuthenticated 的初始值由本地是否存储 userId 信息为准
 
 参考 https://auth0.com/blog/secure-your-react-and-redux-app-with-jwt-authentication/
@@ -64,12 +67,11 @@ isAuthenticated: localStorage.getItem('userId') ? true : false
 - 用户重新打开网站首页，直接就能看到操作盘
 - 程序底层拿到 localStorage 中的 userId 去 server 上判断用户登录是否已经过期
 - 大部分情况是，还未过期，所以用户直接可以看到操作盘上的各类数据都加载完毕
-- 如果过期，用户在操作盘界面的两三秒，也看不到任何数据，然后就被重定向到登录页了
+- 如果过期，用户在操作盘界面的两三秒，也看不到任何数据，然后就被重定向到登录页了，同时显示登录过期
 
 用户体验是完美的。但是如果反之，把 isAuthenticated 默认设置为 false ，页面刷新（或者重新打开页面）用户先看到首页，然后再重定向到操作盘，用户体验就很糟糕了。
 
-再聊其他数据的加载时机。如果用户没有登录一些信息就不必加载，如果用户没有打开特定页面，一些信息就没有必要加载。所以还是按照特定需求，到各个页面的 containers 的 componentDidMount 中去判断一下（要考虑好页面刷新的情况）根据需要加载自己所需要的数据吧。如果一个数据只在一个页面才用到，那就到这个页面的 containers 中去加载，如果很多页面都用到，那就放到 App 的 componentDidMount 中。
-
+但是，注意这种设置方式还是会造成各种麻烦的，要随时注意清空已经过期的 localStorage 中的 userId ，所以还是慎用。
 
 
 ### 每个 container 都要能处理初始化数据为空的情况
