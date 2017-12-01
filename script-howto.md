@@ -42,14 +42,7 @@
 
 ### 能否把一切都写入 Git ？
 
-- 章节标题，小节标题，部分标题都可以写成 git commit 的 short msg
-- 每一部分的内容拆分成多个 commit ，每个 commit 的 short msg 是这一步的任务。
-- 每个 commit 的 long msg 中写这部分的文字稿
-- 每个部分的最后一个 commit 的 long msg 中给出复现成果步骤。
-- 避免重复劳动
-  - 讲的时候不用重复敲或者粘贴 diff 了，搞出一堆错误来！直接展示 git diff （未来是动态 diff ）然后我只负责念 commit msg
-  - 视频文字稿，100% 由 git 仓库生成。
-- 我的最大工作量最成了仔细拆分 commit 了。Cool
+[git-try][https://github.com/happypeter/a-haoqicat/wiki/git-try]
 
 ### 临时视频规范
 
