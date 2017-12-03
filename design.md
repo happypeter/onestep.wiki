@@ -27,6 +27,7 @@
 
 - 完全遵照 https://material.io/
 - 如果可能，照搬：http://www.material-ui.com/#/
+- https://airbnb.design/building-a-visual-language/ 未来也会开发好奇猫自己的视觉语言系统
 
 ### 警告或者提示信息
 
