@@ -1,5 +1,14 @@
 ### ChangeLog
 
+- v7: wip
+  - 课程详细页添加了 github 代码仓库 链接
+
+- v6: 2017.13.3
+  - 添加了账户设置页面，上面目前只有重置密码功能
+  - 页面 header 中显示登录后的用户名，颜色为 #212121
+  - 鼠标滑过用户名，可以看到**设置**链接，这里是进入设置页面的入口
+  - 课程卡片上添加了**课程发布日** ，首页和个人中心页面上的课程卡片的最上方可以看到
+
 - v5: 2017.11.28
   - 只是修改了《好奇猫工作室》
   - 把《好奇猫》《好奇猫工作室》《好奇猫流程图》分别放到了不同的 Page
@@ -20,13 +29,15 @@
 
 ### 基本规范
 
-桌面版按照 container 内容区  1024px 宽度设计，
-代码开发的时候：min-width: 1024px
+- 桌面版核心内容区宽度为固定值 1024px 
+- 各个大块的背景色一直延展到屏幕宽度的 100%
 
 我们的品牌色，配活泼色图标，不要颜色太深的图标。比较清爽。
 
 - 完全遵照 https://material.io/
 - 如果可能，照搬：http://www.material-ui.com/#/
+- https://airbnb.design/building-a-visual-language/ 未来也会开发好奇猫自己的视觉语言系统
+  - https://www.designbetter.co/design-systems-handbook/introducing-design-systems
 
 ### 警告或者提示信息
 
