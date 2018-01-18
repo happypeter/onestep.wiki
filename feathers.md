@@ -47,6 +47,8 @@ bf66d53--update index.html
 
 hqm 中有了 commit 号，配合课程 github 仓库。那么未来的转出格式就有无限的想象空间了，而且可以随时调整。
 
+- [数据库设计](https://github.com/happypeter/onestep/wiki/db-design)
+
 ### 未来想法
 
 - 所谓 Github ，当时很大的一个意思是可以让第三方的人参与进来
