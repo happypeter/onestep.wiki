@@ -17,7 +17,15 @@ api/config/config.js
 api 代码中，拿到阿里云那边给的各项信息，`queueName` 一项不用填写。
 
 
+## 
 
+默认条件下，每小时只能发送五条
+
+`smsClient.sendSMS` 再发就会触发错误
+
+```
+errrrr { isv.BUSINESS_LIMIT_CONTROLError: 触发小时级流控Permits:5
+```
 
 ## 验证失败
 
