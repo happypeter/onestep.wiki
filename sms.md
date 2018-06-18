@@ -17,14 +17,14 @@ api/config/config.js
 api 代码中，拿到阿里云那边给的各项信息，`queueName` 一项不用填写。
 
 
-## 
+## 时级流控
 
 默认条件下，每小时只能发送五条
 
 `smsClient.sendSMS` 再发就会触发错误
 
 ```
-errrrr { isv.BUSINESS_LIMIT_CONTROLError: 触发小时级流控Permits:5
+{ isv.BUSINESS_LIMIT_CONTROLError: 触发小时级流控Permits:5
 ```
 
 ## 验证失败
@@ -40,4 +40,4 @@ api/../msg.js 中进行验证码校验的时候，返回如下
 [0]   Code: 'OK' }
 ```
 
-状态 OK ，但是 `SmsSendDetailDTOs` 没有信息，为何？
+状态 OK ，但是 `SmsSendDetailDTOs` 没有信息，为何？因为电话号码写的是错误的。
