@@ -15,3 +15,21 @@ api/config/config.js
 ```
 
 api 代码中，拿到阿里云那边给的各项信息，`queueName` 一项不用填写。
+
+
+
+
+## 验证失败
+
+
+api/../msg.js 中进行验证码校验的时候，返回如下
+
+```
+{ TotalCount: 0,
+[0]   Message: 'OK',
+[0]   RequestId: '7908EECC-6907-4F43-A16A-40C8E17717F7',
+[0]   SmsSendDetailDTOs: { SmsSendDetailDTO: [] },
+[0]   Code: 'OK' }
+```
+
+状态 OK ，但是 `SmsSendDetailDTOs` 没有信息，为何？
